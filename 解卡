@@ -1,0 +1,34 @@
+忍者快速解卡2.0
+// ==UserScript==
+// @name         Universal Ad Skipper & Content Unlocker
+// @namespace    https://example.com
+// @version      2.0
+// @description  通用广告跳过与内容解锁脚本，支持多种广告平台和钥匙系统
+// @author       Developer
+// @match        *://*.linkvertise.com/*
+// @match        *://*.linkvertise.net/*
+// @match        *://*.link-to.net/*
+// @match        *://loot-link.com/s?*
+// @match        *://lootlabs.gg/*
+// @match        *://*.linkvertise.download/*
+// @match        *://*.platorelay.com/*
+// @match        *://*.lootdest.com/*
+// @grant        GM_xmlhttpRequest
+// @grant        GM_addStyle
+// @grant        GM_setClipboard
+// @grant        GM_notification
+// @connect      bypass.ceo
+// @run-at       document-idle
+// ==/UserScript==
+
+(function() {
+    'use strict';
+    
+    // 添加自定义样式
+    GM_addStyle(`
+        .card-display-overlay {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background-color: rgba(40, 167, 69, 0.9);
+            color: white;
